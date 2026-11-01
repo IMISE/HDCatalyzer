@@ -1,5 +1,9 @@
+include:
+  - https://github.com/IMISE/HDCatalyzer-Proxy.git
+
 services:
   webapp:
+    container_name: webapp
     build:
       context: .
       args:

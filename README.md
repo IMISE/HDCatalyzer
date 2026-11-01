@@ -28,6 +28,12 @@ docker compose up -d
 
 The app can be accessed at http://localhost (or http://localhost:[PORT] if the port was changed to something other than 80).
 
+### docker compose (webapp only)
+
+```sh
+docker compose -f compose-webapp.yml up -d
+```
+
 #### docker
 
 ```sh
